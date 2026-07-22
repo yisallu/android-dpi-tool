@@ -1,0 +1,23 @@
+# Local Android SDK (too large for git)
+/android-sdk/
+
+# Build outputs
+/out/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Signing keys (regenerate with build script)
+debug.keystore
+*.jks
+*.keystore
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~
